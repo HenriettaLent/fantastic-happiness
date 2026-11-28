@@ -1,8 +1,8 @@
 import scratchattach as sa
 
 # ── Config ────────────────────────────────────────────────────────────────────
-USERNAME = "bangrammap_1"
-PASSWORD = "bangrammap_11"
+USERNAME = "WhopperWhopper_1"
+PASSWORD = "WhopperWhopper_11"
 PROJECT_ID = "1444924847"
 
 HARDCODED_STUDIO_IDS = [
